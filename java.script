@@ -1,0 +1,4 @@
+function mostrarMensaje() {
+    document.getElementById("mensaje").innerText =
+    "Tip: Bebe agua, haz ejercicio y duerme bien todos los días.";
+}
